@@ -1,0 +1,7 @@
+print("===== STUDENT INFORMATION =====")
+print("Name: Jay-arr S. Abangan")
+print("Age: 18")
+print("Course: BSIT")
+print("Section: 1BSIT-S9")
+print("Address: Barangay Isla Santa Rosa, Nueva Ecija, Philippines")
+print("Favorite Hobby: Playing Games")
